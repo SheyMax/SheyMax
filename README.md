@@ -10,8 +10,7 @@ I'm a student with a strong interest in Cybersecurity. I enjoy discovering new t
 - 📍 Based in Paris, France
 - 🎓 Studying Computer Science Engineering at EFREI Paris. Previously studied at Université Paris-Cité and Southeast University (China)
 - 🎯 My goal is to work on complex topics that bridge Cybersecurity and AI
-- 🎮 Outside of studying, I enjoy reading and learning about various topics
-- 📖 I also like History, Geography, Astronomy and Biology
+- 📖 Outside of studying, I enjoy reading and learning about History, Geography, Astronomy and Biology
 
 ### My skills
 
