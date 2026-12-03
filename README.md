@@ -8,19 +8,17 @@ I'm a student with a strong interest in Cybersecurity. I enjoy discovering new t
 ### A little about me
 
 - 📍 Based in Paris, France
-- 🎓 Studying Computer Science Engineering
-- 💡 Interested in Cybersecurity
-- 🎯 My goal is to work on complex topics that bridge cybersecurity and AI
+- 🎓 Studying Computer Science Engineering at EFREI Paris. Previously studied Medicine, Biology and Computer Science at Paris-Cité University, and Computer Science at Southeast University (Nanjing, China)
+- 🎯 My goal is to work on complex topics that bridge Cybersecurity and AI
 - 🎮 Outside of studying, I enjoy reading and learning about various topics
 
 ### What I like
 
 - History and Geography
 - Biology
-- Developing video games
 - Watching Football and League of Legends (especially Real Madrid and T1)
 
 ### My skills
 
-- **Languages:** Python, C, C++, Java, HTML, CSS, Javascript, Bash, Powershell
-- **Currently exploring:** Machine Learning
+- **Programming Languages:** Python, C, C++, Java, HTML, CSS, Javascript, Bash, Powershell
+- **Human Languages:** French, English, Spanish, Chinese
